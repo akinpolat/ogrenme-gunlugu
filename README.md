@@ -6,3 +6,4 @@ Bu depoda C++ ve yazılım geliştirme süreçlerinde öğrendiğim konuları k�
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 19.12.2026 | C++ Pointer Temelleri | [cpp/pointer.md](cpp/pointer.md) |
